@@ -6,7 +6,7 @@
     "node": "22.23.4"
   },
   "scripts": {
-    "test": "node --test inventory.test.cjs",
+    "test": "node --test inventory.test.cjs ballot.test.cjs",
     "inventory": "node inventory.cjs"
   }
 }
