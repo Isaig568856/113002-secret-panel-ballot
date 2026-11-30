@@ -1,0 +1,24 @@
+[
+  {
+    "id": "issue-x",
+    "committee": "panel-1",
+    "topic": "review-a",
+    "minimum_participation": 2,
+    "round": 1,
+    "opens_at": 30
+  },
+  {
+    "id": "issue-y",
+    "committee": "panel-1",
+    "topic": "review-b",
+    "minimum_participation": 2,
+    "round": 1,
+    "opens_at": 30
+  },
+  {
+    "id": "recusal",
+    "person": "c8",
+    "topic": "review-b",
+    "at": 28
+  }
+]

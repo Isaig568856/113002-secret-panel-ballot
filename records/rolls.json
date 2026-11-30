@@ -1,0 +1,29 @@
+[
+  {
+    "id": "local-a",
+    "account": "local-3",
+    "person": "a3",
+    "committee": "panel-1"
+  },
+  {
+    "id": "guest-b",
+    "account": "guest-7",
+    "person": "b7",
+    "committee": "panel-1"
+  },
+  {
+    "id": "local-c",
+    "account": "local-8",
+    "person": "c8",
+    "committee": "panel-1"
+  },
+  {
+    "id": "same-late",
+    "accounts": [
+      "local-3",
+      "guest-7"
+    ],
+    "person": "a3",
+    "confirmed_at": 42
+  }
+]

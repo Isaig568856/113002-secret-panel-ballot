@@ -1,0 +1,26 @@
+[
+  {
+    "id": "prior-x-a",
+    "topic": "review-a",
+    "round": 1,
+    "voter_ref": "local-3",
+    "ballot_ref": "box-x-1",
+    "at": 32
+  },
+  {
+    "id": "prior-x-b",
+    "topic": "review-a",
+    "round": 1,
+    "voter_ref": "guest-7",
+    "ballot_ref": "box-x-2",
+    "at": 34
+  },
+  {
+    "id": "prior-y-a",
+    "topic": "review-b",
+    "round": 1,
+    "voter_ref": "local-3",
+    "ballot_ref": "box-y-1",
+    "at": 34
+  }
+]
